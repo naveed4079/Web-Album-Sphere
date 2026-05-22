@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Album Sphere | Customer Albums</title>
+  <link rel="stylesheet" href="Customer-album.css"/>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="Index.html">Album <span>Sphere</span></a>
+      <nav class="nav">
+        <a href="Index.html">Dashboard</a>
+        <a href="Customer-album.html">My Albums</a>
+        <a href="#">Profile</a>
+        <a href="Index.html">Logout</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Title Section -->
+    <section class="page-title">
+      <div class="container">
+        <div class="title-content">
+          <h1>Customer Albums</h1>
+          <p class="subtitle">Manage your albums and upload media to personalized folders.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Create Album Section -->
+    <section class="create-section">
+      <div class="container">
+        <div class="create-card">
+          <div class="create-content">
+            <h2>Create a New Album</h2>
+            <p>Albums created by you are stored in your customer-specific folder and can be shared securely.</p>
+            <a class="btn primary lg" href="album-gallery.html">+ Create New Album</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Album Folders Grid -->
+    <section class="albums-section">
+      <div class="container">
+        <h2 class="section-title">Your Albums</h2>
+        
+        <div class="folders-grid">
+          <!-- Album Folder 1 - Public -->
+          <article class="folder-card">
+            <div class="folder-header public">
+              <div class="folder-icon">📁</div>
+              <div class="visibility-badge public">Public</div>
+            </div>
+            <div class="folder-body">
+              <h3>Wedding 2024</h3>
+              <p class="album-id">Album ID: ALB-10234</p>
+              <p class="media-count">12 media files</p>
+              <div class="actions-grid">
+                <a class="btn outline sm" href="#">Upload Media</a>
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn ghost sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Album Folder 2 - Private -->
+          <article class="folder-card">
+            <div class="folder-header private">
+              <div class="folder-icon">📁</div>
+              <div class="visibility-badge private">Private</div>
+            </div>
+            <div class="folder-body">
+              <h3>Family Portraits</h3>
+              <p class="album-id">Album ID: ALB-55890</p>
+              <p class="media-count">8 media files</p>
+              <div class="actions-grid">
+                <a class="btn outline sm" href="#">Upload Media</a>
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn ghost sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Album Folder 3 - Public -->
+          <article class="folder-card">
+            <div class="folder-header public">
+              <div class="folder-icon">📁</div>
+              <div class="visibility-badge public">Public</div>
+            </div>
+            <div class="folder-body">
+              <h3>Birthday Bash</h3>
+              <p class="album-id">Album ID: ALB-33110</p>
+              <p class="media-count">24 media files</p>
+              <div class="actions-grid">
+                <a class="btn outline sm" href="#">Upload Media</a>
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn ghost sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Album Folder 4 - Private -->
+          <article class="folder-card">
+            <div class="folder-header private">
+              <div class="folder-icon">📁</div>
+              <div class="visibility-badge private">Private</div>
+            </div>
+            <div class="folder-body">
+              <h3>Graduation Photos</h3>
+              <p class="album-id">Album ID: ALB-77220</p>
+              <p class="media-count">16 media files</p>
+              <div class="actions-grid">
+                <a class="btn outline sm" href="#">Upload Media</a>
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn ghost sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Album Folder 5 - Public -->
+          <article class="folder-card">
+            <div class="folder-header public">
+              <div class="folder-icon">📁</div>
+              <div class="visibility-badge public">Public</div>
+            </div>
+            <div class="folder-body">
+              <h3>Travel Adventures</h3>
+              <p class="album-id">Album ID: ALB-98411</p>
+              <p class="media-count">30 media files</p>
+              <div class="actions-grid">
+                <a class="btn outline sm" href="#">Upload Media</a>
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn ghost sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Album Folder 6 - Private -->
+          <article class="folder-card">
+            <div class="folder-header private">
+              <div class="folder-icon">📁</div>
+              <div class="visibility-badge private">Private</div>
+            </div>
+            <div class="folder-body">
+              <h3>Professional Headshots</h3>
+              <p class="album-id">Album ID: ALB-11992</p>
+              <p class="media-count">5 media files</p>
+              <div class="actions-grid">
+                <a class="btn outline sm" href="#">Upload Media</a>
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn ghost sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Album Sphere. All rights reserved. | Customer Portal</p>
+    </div>
+  </footer>
+</body>
+</html>

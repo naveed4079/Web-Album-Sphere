@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Album Sphere | Studio Owner Albums</title>
+  <link rel="stylesheet" href="Studio-owner.css"/>
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="Index.html">Album <span>Sphere</span></a>
+      <nav class="nav">
+        <a href="Index.html">Dashboard</a>
+        <a href="Studio-owner.html">Customer Albums</a>
+        <a href="#">Access Logs</a>
+        <a href="Index.html">Logout</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Title Section -->
+    <section class="page-title">
+      <div class="container">
+        <div class="title-content">
+          <h1>Studio Owner Album Access</h1>
+          <p class="subtitle">Manage customer albums, request OTP access, and upload media.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Folders Section -->
+    <section class="customers-section">
+      <div class="container">
+        <h2 class="section-title">Your Customers</h2>
+
+        <div class="customers-grid">
+          <!-- Customer Folder 1 -->
+          <article class="customer-folder">
+            <div class="folder-header">
+              <div class="folder-icon">👤</div>
+              <h3>John Smith</h3>
+              <p class="customer-id">Customer ID: CUST-001</p>
+            </div>
+
+            <div class="folder-body">
+              <h4 class="albums-label">Albums for this Customer</h4>
+
+              <!-- Album 1 - OTP Verified -->
+              <div class="album-item verified">
+                <div class="album-info">
+                  <p class="album-name">Wedding Ceremony</p>
+                  <p class="album-id">Album ID: ALB-10234</p>
+                  <div class="status-badge verified">✓ OTP Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn ghost xs" href="#">View Album</a>
+                  <a class="btn primary xs" href="#">Upload Media</a>
+                  <a class="btn outline xs" href="#">Access Logs</a>
+                </div>
+              </div>
+
+              <!-- Album 2 - Not Verified -->
+              <div class="album-item not-verified">
+                <div class="album-info">
+                  <p class="album-name">Reception Party</p>
+                  <p class="album-id">Album ID: ALB-10235</p>
+                  <div class="status-badge not-verified">⚠ Not Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn primary xs" href="#">Request OTP Access</a>
+                  <a class="btn ghost xs" href="#">Access Logs</a>
+                </div>
+              </div>
+
+              <!-- Album 3 - OTP Verified -->
+              <div class="album-item verified">
+                <div class="album-info">
+                  <p class="album-name">Honeymoon Photos</p>
+                  <p class="album-id">Album ID: ALB-10236</p>
+                  <div class="status-badge verified">✓ OTP Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn ghost xs" href="#">View Album</a>
+                  <a class="btn primary xs" href="#">Upload Media</a>
+                  <a class="btn outline xs" href="#">Access Logs</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Customer Folder 2 -->
+          <article class="customer-folder">
+            <div class="folder-header">
+              <div class="folder-icon">👤</div>
+              <h3>Sarah Johnson</h3>
+              <p class="customer-id">Customer ID: CUST-002</p>
+            </div>
+
+            <div class="folder-body">
+              <h4 class="albums-label">Albums for this Customer</h4>
+
+              <!-- Album 1 - OTP Verified -->
+              <div class="album-item verified">
+                <div class="album-info">
+                  <p class="album-name">Birthday Celebration</p>
+                  <p class="album-id">Album ID: ALB-20145</p>
+                  <div class="status-badge verified">✓ OTP Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn ghost xs" href="#">View Album</a>
+                  <a class="btn primary xs" href="#">Upload Media</a>
+                  <a class="btn outline xs" href="#">Access Logs</a>
+                </div>
+              </div>
+
+              <!-- Album 2 - Not Verified -->
+              <div class="album-item not-verified">
+                <div class="album-info">
+                  <p class="album-name">Party Highlights</p>
+                  <p class="album-id">Album ID: ALB-20146</p>
+                  <div class="status-badge not-verified">⚠ Not Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn primary xs" href="#">Request OTP Access</a>
+                  <a class="btn ghost xs" href="#">Access Logs</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Customer Folder 3 -->
+          <article class="customer-folder">
+            <div class="folder-header">
+              <div class="folder-icon">👤</div>
+              <h3>Michael Chen</h3>
+              <p class="customer-id">Customer ID: CUST-003</p>
+            </div>
+
+            <div class="folder-body">
+              <h4 class="albums-label">Albums for this Customer</h4>
+
+              <!-- Album 1 - OTP Verified -->
+              <div class="album-item verified">
+                <div class="album-info">
+                  <p class="album-name">Corporate Event</p>
+                  <p class="album-id">Album ID: ALB-30456</p>
+                  <div class="status-badge verified">✓ OTP Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn ghost xs" href="#">View Album</a>
+                  <a class="btn primary xs" href="#">Upload Media</a>
+                  <a class="btn outline xs" href="#">Access Logs</a>
+                </div>
+              </div>
+
+              <!-- Album 2 - Not Verified -->
+              <div class="album-item not-verified">
+                <div class="album-info">
+                  <p class="album-name">Team Building Photos</p>
+                  <p class="album-id">Album ID: ALB-30457</p>
+                  <div class="status-badge not-verified">⚠ Not Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn primary xs" href="#">Request OTP Access</a>
+                  <a class="btn ghost xs" href="#">Access Logs</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Customer Folder 4 -->
+          <article class="customer-folder">
+            <div class="folder-header">
+              <div class="folder-icon">👤</div>
+              <h3>Emma Wilson</h3>
+              <p class="customer-id">Customer ID: CUST-004</p>
+            </div>
+
+            <div class="folder-body">
+              <h4 class="albums-label">Albums for this Customer</h4>
+
+              <!-- Album 1 - OTP Verified -->
+              <div class="album-item verified">
+                <div class="album-info">
+                  <p class="album-name">Graduation Day</p>
+                  <p class="album-id">Album ID: ALB-40567</p>
+                  <div class="status-badge verified">✓ OTP Verified</div>
+                </div>
+                <div class="album-actions">
+                  <a class="btn ghost xs" href="#">View Album</a>
+                  <a class="btn primary xs" href="#">Upload Media</a>
+                  <a class="btn outline xs" href="#">Access Logs</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Album Sphere. All rights reserved. | Studio Owner Portal</p>
+    </div>
+  </footer>
+</body>
+</html>

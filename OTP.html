@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Album Sphere | OTP Verification</title>
+  <link rel="stylesheet" href="OTP.css"/>
+</head>
+<body>
+  <div class="page">
+    <div class="illustration">
+      <img src="OTP.png" alt="OTP Illustration"/>
+    </div>
+
+    <div class="card">
+      <h2>OTP Verification</h2>
+      <p class="otp-description">Enter the 4-digit OTP sent to your email</p>
+
+      <form class="otp-form" action="customer-albums.html" method="get">
+        <div class="otp-inputs">
+          <input 
+            type="text" 
+            id="otp1" 
+            name="otp1" 
+            maxlength="1" 
+            placeholder="0"
+            inputmode="numeric"
+            pattern="[0-9]"
+            required/>
+          <input 
+            type="text" 
+            id="otp2" 
+            name="otp2" 
+            maxlength="1" 
+            placeholder="0"
+            inputmode="numeric"
+            pattern="[0-9]"
+            required/>
+          <input 
+            type="text" 
+            id="otp3" 
+            name="otp3" 
+            maxlength="1" 
+            placeholder="0"
+            inputmode="numeric"
+            pattern="[0-9]"
+            required/>
+          <input 
+            type="text" 
+            id="otp4" 
+            name="otp4" 
+            maxlength="1" 
+            placeholder="0"
+            inputmode="numeric"
+            pattern="[0-9]"
+            required/>
+        </div>
+
+        <button type="submit" class="btn-verify">Verify OTP</button>
+
+        <div class="otp-footer">
+          Didn't receive OTP? <a href="#">Resend</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

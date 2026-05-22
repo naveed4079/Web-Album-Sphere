@@ -1,0 +1,181 @@
+:root {
+    --primary: #7b77ff;
+    --text: #151515;
+    --bg: #f2f2f2;
+    --border: #c9c9c9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+/* .big-box {
+    border: 1px solid black;
+} */
+/* Layout: center-aligned frames */
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;  /* vertically center both frames */
+    justify-content: center;
+    gap: 40px;
+    padding: 32px;
+    overflow-x: hidden;
+}
+
+/* Left visual area with image */
+.illustration {
+    background: var(--primary);
+    border: 1px dotted #7b7b7b;
+    border-radius: 12px;
+    width: 560px;
+    height: 560px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* padding: 20px; */
+}
+
+.illustration img {
+    width: 560px;
+    height: 100%;
+    border-radius: 10px;
+    /* object-fit: contain;  fit image inside without distortion */
+}
+
+/* Right card - same height as illustration */
+.card {
+    background: #fff;
+    border: 1px dotted #7b7b7b;
+    border-radius: 12px;
+    padding: 28px 26px;
+    width: 460px;
+    height: 450px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* center content vertically */
+}
+
+.card h2 {
+    margin: 0 0 8px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin: 0 0 16px;
+    text-align: center;
+    color: #626262;
+    font-size: 14px;
+}
+.subtitle span {
+    color: #000;
+    font-weight: 600;
+}
+
+/* OTP boxes */
+.otp-inputs {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    max-width: 380px;
+    margin: 12px auto 16px;
+}
+.otp-inputs input {
+    width: 52px;
+    height: 52px;
+    text-align: center;
+    font-size: 18px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #f7f7f7;
+    transition: border-color 0.2s, background 0.2s;
+    padding: 0;
+}
+.otp-inputs input:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #fff;
+}
+
+.helper-text {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin: 6px 0 18px;
+}
+.resend {
+    color: #1a0dab;
+    font-weight: 600;
+    text-decoration: none;
+}
+.resend:hover {
+    text-decoration: underline;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 22px;
+    background: var(--primary);
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+.primary-btn:hover { opacity: 0.9; }
+
+.back-link {
+    text-align: center;
+    font-size: 14px;
+    margin: 10px 0 0;
+}
+.back-link a {
+    color: #1a0dab;
+    text-decoration: none;
+    font-weight: 600;
+}
+.back-link a:hover { text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .page {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+    .illustration {
+        width: 100%;
+        max-width: 560px;
+        height: 400px;
+    }
+    .card {
+        width: 100%;
+        max-width: 460px;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .illustration {
+        height: 300px;
+    }
+    .otp-inputs {
+        gap: 8px;
+        max-width: 300px;
+    }
+    .otp-inputs input {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+}

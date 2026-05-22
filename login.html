@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Album Sphere | Login</title>
+  <link rel="stylesheet" href="login.css"/>
+</head>
+<body>
+  <div class="login-page">
+    <!-- Left side - Purple section -->
+    <div class="login-left">
+      <div class="left-content">
+        <h1>Login to</h1>
+        <h2>Album <span>Sphere</span></h2>
+        <p class="tagline">Your memories, secured and simplified</p>
+      </div>
+    </div>
+
+    <!-- Right side - White form section -->
+    <div class="login-right">
+      <div class="login-card">
+        <h2 class="form-title">Login</h2>
+
+        <form class="login-form" action="otp.html" method="get">
+          <div class="form-group">
+            <label for="email">E-Mail</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="Enter E-Mail here"
+              required/>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input 
+              type="password" 
+              id="password" 
+              name="password" 
+              placeholder="Enter Your Password"
+              minlength="6"
+              required/>
+          </div>
+
+          <div class="form-footer-inline">
+            <a href="#" class="forgot-pass">Forgot Pass?</a>
+          </div>
+
+          <div class="form-group">
+            <label for="role">Role</label>
+            <select id="role" name="role" required>
+              <option value="">Select role</option>
+              <option value="customer">Customer</option>
+              <option value="studio-owner">Studio Owner</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-login">Login</button>
+
+          <div class="login-footer">
+            Don't have an Account? <a href="Register.html">Register</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

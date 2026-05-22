@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Album Sphere | Register</title>
+  <link rel="stylesheet" href="Register.css"/>
+</head>
+<body>
+  <div class="register-page">
+    <!-- Left side - Purple section -->
+    <div class="register-left">
+      <div class="left-content">
+        <h1>Register Yourself on</h1>
+        <h2>Album <span>Sphere</span></h2>
+        <p class="tagline">Your memories, secured and simplified</p>
+      </div>
+    </div>
+
+    <!-- Right side - White form section -->
+    <div class="register-right">
+      <div class="register-card">
+        <h2 class="form-title">Register</h2>
+
+        <form class="register-form" action="otp.html" method="get">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              placeholder="Enter Your Name"
+              minlength="2"
+              maxlength="50"
+              pattern="[A-Za-z\s]+"
+              required/>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-Mail</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="Enter E-Mail here"
+              required/>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input 
+              type="password" 
+              id="password" 
+              name="password" 
+              placeholder="Enter Your Password"
+              minlength="6"
+              maxlength="20"
+              required/>
+          </div>
+
+          <div class="form-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input 
+              type="password" 
+              id="confirm-password" 
+              name="confirm-password" 
+              placeholder="Enter Your Password"
+              minlength="6"
+              maxlength="20"
+              required/>
+          </div>
+
+          <div class="form-group">
+            <label for="role">Role</label>
+            <select id="role" name="role" required>
+              <option value="">Select role</option>
+              <option value="customer">Customer</option>
+              <option value="studio-owner">Studio Owner</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-register">Register</button>
+
+          <div class="register-footer">
+            Already have an Account? <a href="login.html">Login</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

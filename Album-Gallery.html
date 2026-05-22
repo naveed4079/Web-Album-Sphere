@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Album Sphere | My Albums</title>
+  <link rel="stylesheet" href="album-gallery.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="Index.html">Album <span>Sphere</span></a>
+      <nav class="nav">
+        <a href="Index.html">Dashboard</a>
+        <a href="customer-albums.html">My Albums</a>
+        <a href="#">Profile</a>
+        <a href="Index.html">Logout</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-head-inner">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h1>My Albums</h1>
+          <p class="subtext">Manage, share, and download your albums in one place.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="customer-albums.html">+ Create New Album</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container">
+        <div class="albums-grid">
+          <!-- Public album (Studio Owner) -->
+          <article class="card album">
+            <div class="thumb public">
+              <div class="badge vis public">Public</div>
+            </div>
+            <div class="album-body">
+              <div class="meta">
+                <h3>Summer Escape</h3>
+                <p class="muted">Album ID: ALB-10234</p>
+              </div>
+              <div class="role-badge owner">Studio Owner</div>
+              <div class="actions-row">
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn outline sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Share</a>
+              </div>
+              <div class="owner-row">
+                <a class="btn ghost sm" href="#">Upload Media</a>
+                <a class="btn ghost sm" href="#">Access Logs</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Public album (Customer) -->
+          <article class="card album">
+            <div class="thumb public">
+              <div class="badge vis public">Public</div>
+            </div>
+            <div class="album-body">
+              <div class="meta">
+                <h3>Wedding Highlights</h3>
+                <p class="muted">Album ID: ALB-98411</p>
+              </div>
+              <div class="role-badge customer">Customer</div>
+              <div class="actions-row">
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn outline sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Share</a>
+              </div>
+              <div class="customer-row">
+                <a class="btn ghost sm" href="#">Upload Media</a>
+                <a class="btn ghost sm" href="#">Download Media</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Private album (Studio Owner) -->
+          <article class="card album">
+            <div class="thumb private">
+              <div class="badge vis private">Private</div>
+            </div>
+            <div class="album-body">
+              <div class="meta">
+                <h3>Client Drafts</h3>
+                <p class="muted">Album ID: ALB-77220</p>
+              </div>
+              <div class="role-badge owner">Studio Owner</div>
+              <div class="actions-row">
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn outline sm" href="#">Download</a>
+              </div>
+              <div class="owner-row">
+                <a class="btn ghost sm" href="#">Upload Media</a>
+                <a class="btn ghost sm" href="#">Access Logs</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Private album (Customer) -->
+          <article class="card album">
+            <div class="thumb private">
+              <div class="badge vis private">Private</div>
+            </div>
+            <div class="album-body">
+              <div class="meta">
+                <h3>Family Moments</h3>
+                <p class="muted">Album ID: ALB-55890</p>
+              </div>
+              <div class="role-badge customer">Customer</div>
+              <div class="actions-row">
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn outline sm" href="#">Download</a>
+              </div>
+              <div class="customer-row">
+                <a class="btn ghost sm" href="#">Upload Media</a>
+                <a class="btn ghost sm" href="#">Download Media</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Additional samples -->
+          <article class="card album">
+            <div class="thumb public">
+              <div class="badge vis public">Public</div>
+            </div>
+            <div class="album-body">
+              <div class="meta">
+                <h3>Travel Journal</h3>
+                <p class="muted">Album ID: ALB-33110</p>
+              </div>
+              <div class="role-badge owner">Studio Owner</div>
+              <div class="actions-row">
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn outline sm" href="#">Download</a>
+                <a class="btn ghost sm" href="#">Share</a>
+              </div>
+              <div class="owner-row">
+                <a class="btn ghost sm" href="#">Upload Media</a>
+                <a class="btn ghost sm" href="#">Access Logs</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card album">
+            <div class="thumb private">
+              <div class="badge vis private">Private</div>
+            </div>
+            <div class="album-body">
+              <div class="meta">
+                <h3>Portrait Set</h3>
+                <p class="muted">Album ID: ALB-11992</p>
+              </div>
+              <div class="role-badge customer">Customer</div>
+              <div class="actions-row">
+                <a class="btn primary sm" href="#">View Album</a>
+                <a class="btn outline sm" href="#">Download</a>
+              </div>
+              <div class="customer-row">
+                <a class="btn ghost sm" href="#">Upload Media</a>
+                <a class="btn ghost sm" href="#">Download Media</a>
+                <a class="btn ghost sm" href="#">Privacy Settings</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Album Sphere. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
